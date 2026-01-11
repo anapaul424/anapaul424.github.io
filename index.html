@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="UTF-8">
+   <title>Mi primera web</title>
+<style>
+  body {
+    background-color: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+  }
+  
+  h1 {
+    color: #ff4d6d;
+  }
+  
+  p {
+    font-size: 18px;
+  }
+.contenedor {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+}
+
+.caja {
+  background-color: #222;
+  padding: 20px;
+  border-radius: 10px;
+}
+@media (min-width: 768px) {
+  .contenedor {
+    flex-direction: row;
+    justify-content: center;
+  }
+  .caja {
+    width: 200px;
+  }
+}
+</style>
+</head>
+<body>
+<div class="contenedor">
+  <div class="caja">
+    <h2>Películas</h2>
+    <p>Mi lista personal</p>
+  </div>
+
+  <div class="caja">
+    <h2>Series</h2>
+    <p>Las que si valen la pena</p>
+  </div>
+
+  <div class="caja">
+    <h2>Favoritas</h2>
+    <p>Las voveria a ver</p>
+  </div>
+</div>
+</body>
+<html>
